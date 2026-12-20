@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: futuraBook;
+}
+
+@font-face{
+    font-family: 'futuraBook';
+    src: url(../font/futurabkbtrusbyme_book.otf);
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    max-width: 100vw;
+    max-height: 100vh;
+}
+
+header, footer{
+    border: 1px solid;
+    gap: 5px;
+}
+
+header{
+    background-color: lightskyblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75px;
+}
+
+.logo{
+    display: flex;
+    width: 70px;
+    align-self: center;
+    padding-left: 5px;
+}
+
+
+
+nav{
+    display: flex;
+    width: 280px;
+    height: 35px;
+    justify-content: end;
+    gap: 10px;
+}
+
+.buttonPersonalCab{
+    height: 35px;
+    width: 170px;
+    background-color: lightskyblue;
+    color: white;
+    font-weight: 300;
+    font-size: larger;
+    border: 0;
+    padding-right: 5px;
+}
+
+
+.btn{
+    height: 35px;
+    width: 100px;
+    background-color: lightskyblue;
+    color: white;
+    font-weight: 300;
+    font-size: larger;
+    border: 0;
+}
+
+.search{
+    display: flex;
+    padding: 0px 10px 0px 0px;
+    height: 20px;
+    font-size: large;
+    width: 320px;
+    transition: 0.5s;
+}
+
+.search:hover{
+    display: flex;
+    padding: 0px 10px 0px 0px;
+    height: 30px;
+    font-size: larger;
+    width: 340px;
+    transition: 0.5s;
+}
+
+.search:focus{
+    display: flex;
+    padding: 0px 10px 0px 0px;
+    height: 30px;
+    width: 340px;
+    font-size: larger;
+    transition: 0.5s;
+}
+
+.btn:hover, .buttonPersonalCab:hover{
+    color: rgb(87, 87, 87);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+
+main{
+    margin: auto;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px 30px 0px;
+    height: 100%;
+    gap: 10px;
+    max-width: 1440px;
+    min-width: 390px;
+}
+
+main button{
+    height: 25vh;
+    width: 50vw;
+    background-color: lightskyblue;
+    border-radius: 25px 25px 0px 0px;
+    color: white;
+    font-weight: 400;
+    font-size: 50px;
+    border: 0;
+}
+
+.colorful-div{
+    background-color: #5fb7f1;
+    padding: 0px 0px 0px 10px;
+}
+
+.otherColorful-div{
+    padding: 0px 0px 0px 10px;
+}
+
+.profButton1{
+    background: url("images/students_l\ \(11\).png");
+    background-position: 10px -50px;
+}
+
+
+.profButton2{
+    background: url("images/2_geekbrains.by-samye-strannye-yazyki-programmirovaniya-min-1536x864.png");
+    background-position: -20px -50px;
+}
+
+.profButton3{
+    background: url(images/126.png);
+    background-position: -150px -200px;
+}
+
+.SomeTextBox{
+    padding-top: 10px;
+}
+
+.sidebar{
+    grid-area: sd;
+}
+
+
+
+.wrap_card{
+    display: flex;
+    flex-direction: column;
+}
+
+.info_card{
+    display: flex;
+    max-width: 50vw;
+    flex-direction: column;
+    background-color: lightskyblue;
+    color: white;
+    border-radius: 0px 0px 25px 25px;
+    padding: 10px 0px 0px 0px;
+    overflow: hidden;
+    max-height: 0;          
+    transform: translateY(0);
+    transition: all 0.4s ease;
+}
+
+
+
+.hidden{
+    max-height: 500px;
+   
+    transform: translateY(0);
+    transition: max-height 0.4s ease,  transform 0.4s ease;
+}
+
+.deleted{
+    display: none;
+}
+
+footer{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: lightskyblue;
+}
